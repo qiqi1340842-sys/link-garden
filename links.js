@@ -89,6 +89,26 @@ window.gardenLinks = [
     "placeholder": false
   },
   {
+    "title": "新港25周年年会AI短片｜初步创作构思",
+    "description": "新港25周年年会 AI 短片的初步创作构思。",
+    "category": "品牌与活动",
+    "status": "年会方案",
+    "url": "https://xingang-25-film-concept.qiqi1340842.chatgpt.site/",
+    "entryType": "web",
+    "placeholder": false
+  },
+  {
+    "title": "2027新港集团年会｜视频制作时间线",
+    "description": "2027新港集团年会视频制作的时间线与进度安排。",
+    "category": "品牌与活动",
+    "status": "年会制作",
+    "repo": "nianhui-demo",
+    "url": "https://qiqi1340842-sys.github.io/nianhui-demo/",
+    "repository": "https://github.com/qiqi1340842-sys/nianhui-demo",
+    "entryType": "web",
+    "placeholder": false
+  },
+  {
     "title": "品牌升级｜拍摄执行方案",
     "description": "公司品牌升级项目中的拍摄执行方案，包含理小路与员工线相关资料。",
     "category": "品牌与活动",
